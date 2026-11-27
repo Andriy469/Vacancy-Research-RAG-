@@ -1,0 +1,2 @@
+python-dotenv pymongo langchain-groq langchain-huggingface
+langchain-core langgraph sentence-transformers streamlit
